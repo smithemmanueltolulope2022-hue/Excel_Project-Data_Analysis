@@ -47,22 +47,22 @@ The dataset contains approximately 32,000 data job postings from 2023, including
 - Then, I transformed each query by changing column types, removing unnecessary columns, cleaning text to eliminate specific words, and trimming excess whitespace.
     - 📊 data_jobs_all
 
-        ![2_Project_Analysis_Screenshot1.png](/0_Resources/Images/2_Project_Analysis_Screenshot1.png)
+      <img width="244" height="312" alt="2_Project_Analysis_Screenshot1" src="https://github.com/user-attachments/assets/9c1c175f-ac52-4afd-bd16-16cc416fa56d" />
 
     - 🛠️ data_job_skills
 
-        ![2_Project_Analysis_Screenshot2.png](/0_Resources/Images/2_Project_Analysis_Screenshot2.png)
+      <img width="243" height="328" alt="2_Project_Analysis_Screenshot2" src="https://github.com/user-attachments/assets/8c592e05-af9c-4b82-b601-3b0aa60c5c30" />
 
 #### 🔗 Load
 
 - Finally, I loaded both transformed queries into the workbook, setting the foundation for my subsequent analysis.
     - 📊 data_jobs_all
 
-        ![2_Project_Analysis_Screenshot3.png](/0_Resources/Images/2_Project_Analysis_Screenshot3.png)
+<img width="1916" height="649" alt="2_Project_Analysis_Screenshot3" src="https://github.com/user-attachments/assets/454c3b8b-68f8-4f95-9cb3-c8f2ae76eb4c" />
 
     - 🛠️ data_job_skills
 
-        ![2_Project_Analysis_Screenshot4.png](/0_Resources/Images/2_Project_Analysis_Screenshot4.png)
+<img width="1914" height="702" alt="2_Project_Analysis_Screenshot4" src="https://github.com/user-attachments/assets/bc91cb45-dcd7-4938-a3fd-cd436abc0a89" />
 
 ### 📊 Analysis
 
@@ -71,7 +71,8 @@ The dataset contains approximately 32,000 data job postings from 2023, including
 - 📈 Job titles such as Senior Data Engineer and Data Scientist generally showed higher skill requirements and median salaries in the analysis which shows there is a positive correlation between the number of skills requested in job postings and the median salary.  
 - 💼 Roles that require fewer skills, like Business Analyst, tend to offer lower salaries, suggesting that more specialized skill sets command higher market value.
 
-    ![2_Project_Analysis_Chart1.png](/0_Resources/Images/2_Project_Analysis_Chart1.png)
+<img width="874" height="537" alt="2_Project_Analysis_Chart1" src="https://github.com/user-attachments/assets/e13474c7-be8e-43ad-b0b4-c08c79afcbe3" />
+
 
 #### 🤔 So What
 
@@ -107,7 +108,7 @@ The dataset contains approximately 32,000 data job postings from 2023, including
 - 💼 Job roles like Senior Data Engineer and Data Scientist command higher median salaries both in the US and internationally, showcasing the global demand for high-level data expertise.
 - 💰 The salary disparity between US and Non-US roles is particularly notable in high-tech jobs, which might be influenced by the concentration of tech industries in the US.
 
-    ![2_Project_Analysis_Chart2.png](/0_Resources/Images/2_Project_Analysis_Chart2.png)
+    <img width="1776" height="738" alt="2_Project_Analysis_Chart2" src="https://github.com/user-attachments/assets/0f29a0b7-78fa-4fa5-a179-45a6b93c0147" />
 
 #### **🤔 So What**
 
@@ -126,13 +127,13 @@ The dataset contains approximately 32,000 data job postings from 2023, including
 
 - I created a relationship between my two tables using the `job_id` column.
 
-    ![2_Project_Analysis_Screenshot5.png](/0_Resources/Images/2_Project_Analysis_Screenshot5.png)
+   <img width="1788" height="1264" alt="2_Project_Analysis_Screenshot5" src="https://github.com/user-attachments/assets/fb930a53-0b47-4ae4-9b67-bfb777c61ceb" />
 
 #### 📃 Power Pivot Menu
 
 - The Power Pivot menu was used to refine my data model and makes it easy to create measures.
 
-    ![2_Project_Analysis_Screenshot6.png](/0_Resources/Images/2_Project_Analysis_Screenshot6.png)
+   <img width="1918" height="742" alt="2_Project_Analysis_Screenshot6" src="https://github.com/user-attachments/assets/49754870-bd8e-45d3-89b3-3ec992329dc4" />
 
 ### 📊Analysis
 
@@ -140,7 +141,7 @@ The dataset contains approximately 32,000 data job postings from 2023, including
 
 - 💻 SQL and Python ranked among the most requested skills, while AWS and Azure also showed strong demand.
 
-    ![2_Project_Analysis_Chart3.png](/0_Resources/Images/2_Project_Analysis_Chart3.png)
+    <img width="759" height="513" alt="2_Project_Analysis_Chart3" src="https://github.com/user-attachments/assets/a16c5914-6171-42c6-b228-fa18ebf9eb1f" />
 
 #### 🤔So What
 
@@ -164,7 +165,7 @@ The dataset contains approximately 32,000 data job postings from 2023, including
 - 💰 Higher median salaries are associated with skills like Python, Oracle, and SQL, suggesting their critical role in high-paying tech jobs.
 - 📉 Skills like PowerPoint and Word have the lowest median salaries and likelihood, indicating less specialization and demand in high-salary sectors.
 
-    ![2_Project_Analysis_Chart4.png](/0_Resources/Images/2_Project_Analysis_Chart4.png)
+  <img width="862" height="452" alt="2_Project_Analysis_Chart4" src="https://github.com/user-attachments/assets/affb88ea-b5a6-4400-a1ca-e5dba1ac4f3f" />
 
 ### 🤔So What
 
