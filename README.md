@@ -1,5 +1,16 @@
-# Excel_Project-Data_Analysis
-My project demonstrating my excel skills 
 
+# My Excel Data Analytics Projects 
+This repository contains Excel projects completed during my study of Excel for Data Analytics, covering data cleaning, analysis, data modelling, and dashboard development. 
+## Salary Dashboard
+This data jobs salary dashboard was created to help job seekers investigate salaries for their desired jobs, compare compensation across countries and employment types and ensure they're being adequately compensated.  
+[Checkout my work here](Project_1-Dashboard)  
 
-i edited this on github
+<img width="800" height="333" alt="1_Salary_Dashboard_Final_Dashboard" src="https://github.com/user-attachments/assets/d9383913-47c4-4c7d-afd5-28859f9c60b8" />
+  
+
+## Salary Analysis  
+This project explores the most in-demand skills in data job postings, how much professionals with these skills earn, and whether having more skills is associated with higher pay. 
+[Checkout my work here](Project_2-Analysis)
+
+<img width="874" height="537" alt="2_Project_Analysis_Chart1" src="https://github.com/user-attachments/assets/010d5eac-c3d3-46f4-9584-c53814250d89" />
+<img width="759" height="513" alt="2_Project_Analysis_Chart3" src="https://github.com/user-attachments/assets/9ae6f974-3679-42e5-8a64-ef2e8251e079" />
