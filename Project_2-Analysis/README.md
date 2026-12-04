@@ -1,17 +1,16 @@
-
 # Project 2 Analysis
 
 ## Introduction
 
-As a former job seeker, I’ve always been surprised by the lack of data exploring the most optimal jobs and skills in the data science market. I set out to understand what skills top employers request and how to land more pay.
+This project explores the most in-demand skills in data job postings, how much professionals with these skills earn, and whether having more skills is associated with higher pay.
 
 ### Questions to Analyze
 
 To understand the data science job market, I asked the following:
 
 1. **Do more skills get you better pay?**
-2. **What’s the salary for data jobs in different regions?**
-3. **What are the top skills of data professionals?**
+2. **How do data job salaries differ across countries?**
+3. **What are the most in-demand skills of data professionals?**
 4. **What’s the pay for the top 10 skills?**
 
 ### Excel Skills Used
@@ -26,9 +25,7 @@ The following Excel skills were utilized for analysis:
 
 ### Data Jobs Dataset
 
-The dataset used for this project contains real-world data science job information from 2023. The dataset is available via my Excel course, which provides a foundation for analyzing data using Excel. 
-
-It includes detailed information on:
+The dataset contains approximately 32,000 data job postings from 2023, including:
 
 - **👨‍💼 Job titles**
 - **💰 Salaries**
@@ -71,7 +68,7 @@ It includes detailed information on:
 
 #### 💡 Insights
 
-- 📈 There is a positive correlation between the number of skills requested in job postings and the median salary, particularly in roles like Senior Data Engineer and Data Scientist.
+- 📈 Job titles such as Senior Data Engineer and Data Scientist generally showed higher skill requirements and median salaries in the analysis which shows there is a positive correlation between the number of skills requested in job postings and the median salary.  
 - 💼 Roles that require fewer skills, like Business Analyst, tend to offer lower salaries, suggesting that more specialized skill sets command higher market value.
 
     ![2_Project_Analysis_Chart1.png](/0_Resources/Images/2_Project_Analysis_Chart1.png)
@@ -80,7 +77,7 @@ It includes detailed information on:
 
 - This trend emphasizes the value of acquiring multiple relevant skills, particularly for individuals aiming for higher-paying roles.
 
-## 2️⃣ What’s the salary for data jobs in different regions?
+## 2️⃣ How do data job salaries differ across countries?
 
 ### 🧮 Skills: PivotTables & DAX
 
@@ -114,7 +111,7 @@ It includes detailed information on:
 
 #### **🤔 So What**
 
-- These salary insights are important for planning and salary negotiations, helping professionals and companies align their offers with market standards while considering geographical variations.
+- These comparisons highlight how job location can influence salary expectations in the data industry.  
 
 ## 3️⃣ What are the top skills of data professionals?
 
@@ -141,14 +138,13 @@ It includes detailed information on:
 
 #### 💡Insights
 
-- 💻 SQL and Python dominate as top skills in data-related jobs, reflecting their foundational role in data processing and analysis.
-- ☁️ Emerging technologies like AWS and Azure also show significant presence, underlining the industry's shift towards cloud services and big data technologies.
+- 💻 SQL and Python ranked among the most requested skills, while AWS and Azure also showed strong demand.
 
     ![2_Project_Analysis_Chart3.png](/0_Resources/Images/2_Project_Analysis_Chart3.png)
 
 #### 🤔So What
 
-- Understanding prevalent skills in the industry not only helps professionals stay competitive but also guides training and educational programs to focus on the most impactful technologies.
+- Identifying in-demand skills helps highlight the technologies employers frequently seek in data professionals.
 
 ## 4️⃣ What’s the pay of the top 10 skills?
 
@@ -176,6 +172,4 @@ It includes detailed information on:
 
 ## Conclusion
 
-As a data enthusiast and former job seeker, I embarked on this Excel-based project to uncover valuable insights about the data science job market. Using a dataset I've curated from real-world job postings, I analyzed job titles, salaries, locations, and essential skills. By leveraging Excel features like Power Query, PivotTables, DAX, and charts, I discovered key correlations between multiple skills and higher salaries, particularly in Python, SQL, and cloud technologies. 
-
-I hope this project serves as a practical guide for data professionals and provides an overview of the skills needed for higher-paying roles.
+This project provided practical experience in data cleaning, data modelling, DAX, and data analysis using Excel. It also offered insights into salary trends, skill demand, and the relationship between job requirements and compensation. 
