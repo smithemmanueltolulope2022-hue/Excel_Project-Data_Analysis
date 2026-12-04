@@ -12,5 +12,5 @@ This data jobs salary dashboard was created to help job seekers investigate sala
 This project explores the most in-demand skills in data job postings, how much professionals with these skills earn, and whether having more skills is associated with higher pay. 
 [Checkout my work here](Project_2-Analysis)
 
-<img width="874" height="537" alt="2_Project_Analysis_Chart1" src="https://github.com/user-attachments/assets/010d5eac-c3d3-46f4-9584-c53814250d89" />
-<img width="759" height="513" alt="2_Project_Analysis_Chart3" src="https://github.com/user-attachments/assets/9ae6f974-3679-42e5-8a64-ef2e8251e079" />
+<img width="874" height="537" alt="2_Project_Analysis_Chart1" src="https://github.com/user-attachments/assets/ed7b1c4a-71b3-4379-81af-af326c3b63b6" />
+<img width="759" height="513" alt="2_Project_Analysis_Chart3" src="https://github.com/user-attachments/assets/bc7be16a-b37e-4ab1-a50a-d9f8322b0edf" />
