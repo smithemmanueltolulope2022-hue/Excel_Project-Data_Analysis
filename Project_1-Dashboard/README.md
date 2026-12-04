@@ -7,7 +7,7 @@
 This dashboard was created to help job seekers explore salaries across different data-related roles, compare earnings by country and employment type, and make more informed career decisions.  
 
 ### Dashboard File
-My final dashboard is in [1_Salary_Dashboard.xlsx](1_Salary_Dashboard.xlsx).
+My final dashboard is in [1_Salary_Dashboard.xlsx](1_Salary_Dashboard.xlsx)  
 
 ### Excel Skills Used
 
